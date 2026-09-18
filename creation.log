@@ -1,0 +1,41 @@
+2026-09-18 02:34:35.244Z: Host information
+2026-09-18 02:34:35.254Z: ----------------
+2026-09-18 02:34:35.254Z: OS: Ubuntu 22.04.5 LTS (stable release)
+2026-09-18 02:34:35.255Z: Image details: https://github.com/github/codespaces-host-images/blob/main/README.md
+2026-09-18 02:34:35.255Z: ----------------
+
+=================================================================================
+2026-09-18 02:34:35.255Z: Configuration starting...
+2026-09-18 02:34:35.265Z: Cloning...
+2026-09-18 02:34:35.316Z: Using image: mcr.microsoft.com/devcontainers/universal
+
+=================================================================================
+2026-09-18 02:34:35.339Z: Creating container...
+2026-09-18 02:34:35.396Z: $ devcontainer up --id-label Type=codespaces --workspace-folder /var/lib/docker/codespacemount/workspace/codespaces-blank --mount type=bind,source=/.codespaces/agent/mount/cache,target=/vscode --user-data-folder /var/lib/docker/codespacemount/.persistedshare --container-data-folder .vscode-remote/data/Machine --container-system-data-folder /var/vscode-remote --log-level trace --log-format json --update-remote-user-uid-default never --mount-workspace-git-root false --omit-config-remote-env-from-metadata --skip-non-blocking-commands --skip-post-create --expect-existing-container --override-config /root/.codespaces/shared/merged_devcontainer.json --default-user-env-probe loginInteractiveShell --container-session-data-folder /workspaces/.codespaces/.persistedshare/devcontainers-cli/cache --secrets-file /root/.codespaces/shared/user-secrets-envs.json
+2026-09-18 02:34:35.591Z: @devcontainers/cli 0.83.3. Node.js v18.20.8. linux 6.8.0-1064-azure x64.
+2026-09-18 02:34:35.861Z: $ docker start a55f4ce3ffa8db4dca884700bd984f7c3452a7dbefcc4f91689268ea31e22c66
+2026-09-18 02:34:36.085Z: a55f4ce3ffa8db4dca884700bd984f7c3452a7dbefcc4f91689268ea31e22c66
+
+2026-09-18 02:34:36.089Z: Stop: Run: docker start a55f4ce3ffa8db4dca884700bd984f7c3452a7dbefcc4f91689268ea31e22c66
+2026-09-18 02:34:36.297Z: Outcome: success User: codespace WorkspaceFolder: /workspaces/codespaces-blank
+2026-09-18 02:34:36.304Z: devcontainer process exited with exit code 0
+
+=================================================================================
+2026-09-18 02:34:36.774Z: Running blocking commands...
+2026-09-18 02:34:36.805Z: $ devcontainer up --id-label Type=codespaces --workspace-folder /var/lib/docker/codespacemount/workspace/codespaces-blank --mount type=bind,source=/.codespaces/agent/mount/cache,target=/vscode --user-data-folder /var/lib/docker/codespacemount/.persistedshare --container-data-folder .vscode-remote/data/Machine --container-system-data-folder /var/vscode-remote --log-level trace --log-format json --update-remote-user-uid-default never --mount-workspace-git-root false --omit-config-remote-env-from-metadata --skip-non-blocking-commands --expect-existing-container --override-config /root/.codespaces/shared/merged_devcontainer.json --default-user-env-probe loginInteractiveShell --container-session-data-folder /workspaces/.codespaces/.persistedshare/devcontainers-cli/cache --secrets-file /root/.codespaces/shared/user-secrets-envs.json
+2026-09-18 02:34:37.068Z: @devcontainers/cli 0.83.3. Node.js v18.20.8. linux 6.8.0-1064-azure x64.
+2026-09-18 02:34:37.489Z: Outcome: success User: codespace WorkspaceFolder: /workspaces/codespaces-blank
+2026-09-18 02:34:37.500Z: devcontainer process exited with exit code 0
+
+=================================================================================
+2026-09-18 02:34:37.545Z: Configuring codespace...
+
+=================================================================================
+2026-09-18 02:34:37.545Z: Running commands...
+2026-09-18 02:34:37.546Z: $ devcontainer up --id-label Type=codespaces --workspace-folder /var/lib/docker/codespacemount/workspace/codespaces-blank --expect-existing-container --skip-post-attach --mount type=bind,source=/.codespaces/agent/mount/cache,target=/vscode --container-data-folder .vscode-remote/data/Machine --container-system-data-folder /var/vscode-remote --log-level trace --log-format json --update-remote-user-uid-default never --mount-workspace-git-root false --override-config /root/.codespaces/shared/merged_devcontainer.json --default-user-env-probe loginInteractiveShell --container-session-data-folder /workspaces/.codespaces/.persistedshare/devcontainers-cli/cache --secrets-file /root/.codespaces/shared/user-secrets-envs.json
+2026-09-18 02:34:38.228Z: @devcontainers/cli 0.83.3. Node.js v18.20.8. linux 6.8.0-1064-azure x64.
+2026-09-18 02:34:38.370Z: Outcome: success User: codespace WorkspaceFolder: /workspaces/codespaces-blank
+2026-09-18 02:34:38.380Z: devcontainer process exited with exit code 0
+
+=================================================================================
+2026-09-18 02:34:38.488Z: Finished configuring codespace.
